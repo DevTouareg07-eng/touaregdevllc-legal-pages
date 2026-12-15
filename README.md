@@ -10,6 +10,10 @@ Public, shared home for legal pages used by Touareg Dev apps. The GitHub reposit
 - Sands of Anubis iOS privacy policy: <https://devtouareg07-eng.github.io/touaregdevllc-legal-pages/apps/sands-of-anubis-ios/privacy-policy.html>
 - Sands of Anubis iOS terms of service: <https://devtouareg07-eng.github.io/touaregdevllc-legal-pages/apps/sands-of-anubis-ios/terms-of-service.html>
 - Sands of Anubis iOS contact and support: <https://devtouareg07-eng.github.io/touaregdevllc-legal-pages/apps/sands-of-anubis-ios/contact-support.html>
+- [Terminus Pop for iOS and Android](https://devtouareg07-eng.github.io/touaregdevllc-legal-pages/apps/terminus-pop/)
+  - [Privacy Policy](https://devtouareg07-eng.github.io/touaregdevllc-legal-pages/apps/terminus-pop/privacy-policy.html)
+  - [Terms of Service](https://devtouareg07-eng.github.io/touaregdevllc-legal-pages/apps/terminus-pop/terms-of-service.html)
+  - [Contact & Support](https://devtouareg07-eng.github.io/touaregdevllc-legal-pages/apps/terminus-pop/contact-support.html)
 
 GitHub Pages deploys the `site/` directory on each push to `main` through `.github/workflows/deploy-pages.yml`.
 
@@ -33,6 +37,11 @@ site/
       privacy-policy.html
       terms-of-service.html
     sands-of-anubis-ios/
+      index.html
+      privacy-policy.html
+      terms-of-service.html
+      contact-support.html
+    terminus-pop/
       index.html
       privacy-policy.html
       terms-of-service.html
