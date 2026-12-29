@@ -14,8 +14,15 @@ Public, shared home for legal pages used by Touareg Dev apps. The GitHub reposit
   - [Privacy Policy](https://devtouareg07-eng.github.io/touaregdevllc-legal-pages/apps/terminus-pop/privacy-policy.html)
   - [Terms of Service](https://devtouareg07-eng.github.io/touaregdevllc-legal-pages/apps/terminus-pop/terms-of-service.html)
   - [Contact & Support](https://devtouareg07-eng.github.io/touaregdevllc-legal-pages/apps/terminus-pop/contact-support.html)
+- [Majestic Match for iOS, Android and web](https://devtouareg07-eng.github.io/touaregdevllc-legal-pages/apps/majestic-match/)
+  - [Privacy Policy](https://devtouareg07-eng.github.io/touaregdevllc-legal-pages/apps/majestic-match/privacy-policy.html)
+  - [Terms of Service](https://devtouareg07-eng.github.io/touaregdevllc-legal-pages/apps/majestic-match/terms-of-service.html)
+  - [Contact & Support](https://devtouareg07-eng.github.io/touaregdevllc-legal-pages/apps/majestic-match/contact-support.html)
+  - [Account & Data Deletion](https://devtouareg07-eng.github.io/touaregdevllc-legal-pages/apps/majestic-match/account-deletion.html)
 
 GitHub Pages deploys the `site/` directory on each push to `main` through `.github/workflows/deploy-pages.yml`.
+
+Majestic Match includes these pages offline. Edit `src/legal.ts` in the game and run `npm run legal:export -- /path/to/touaregdevllc-legal-pages/site` from the game to keep both copies in sync.
 
 ## Add another app
 
@@ -46,6 +53,12 @@ site/
       privacy-policy.html
       terms-of-service.html
       contact-support.html
+    majestic-match/
+      index.html
+      privacy-policy.html
+      terms-of-service.html
+      contact-support.html
+      account-deletion.html
   assets/
     legal.css
   templates/
